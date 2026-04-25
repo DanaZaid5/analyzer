@@ -1,0 +1,6 @@
+Flask
+flask-cors
+wordfreq
+gunicorn
+pronouncing
+setuptools
